@@ -1,0 +1,55 @@
+$kind: http-request
+name: http://localhost:5000/api/orders
+description: |-
+  Generated from cURL: curl --location --request POST "http://localhost:5000/api/orders" \
+  --header "Authorization: Bearer YOUR_USER_TOKEN" \
+  --header "Content-Type: application/json" \
+  --data-raw '{
+    "items": [
+      {
+        "productId": "PRODUCT_ID",
+        "quantity": 2,
+        "price": 79999
+      }
+    ],
+    "totalAmount": 159998,
+    "address": {
+      "fullName": "John Doe",
+      "street": "123 Main Street",
+      "city": "Mumbai",
+      "postalCode": "400001",
+      "country": "India"
+    },
+    "paymentId": "PAYMENT_ID"
+  }'
+url: http://localhost:5000/api/orders
+method: POST
+headers:
+  Authorization: Bearer YOUR_USER_TOKEN
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "items": [
+        {
+          "productId": "6b32631bd5b610a6d28334de",
+          "quantity": 12,
+          "price": 999
+        }
+      ],
+      "totalAmount": 11988,
+      "address": {
+        "fullName": "Devesh Kadam",
+        "street": "Old Main Street",
+        "city": "Pune",
+        "postalCode": "403101",
+        "country": "India"
+      },
+      "paymentId": "PAYMENT_ID"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1386}}"
+order: 5000

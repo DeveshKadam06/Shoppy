@@ -1,0 +1,9 @@
+$kind: http-request
+name: ADMIN --GET ALL USERS
+url: http://localhost:5000/api/auth/users
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0v4b}}"
+order: 8000

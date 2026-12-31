@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:5000/api/auth/verify-email
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"your_test_email@gmail.com\",\r
+
+    \    \"otp\": \"799972\"\r
+
+    }"
+order: 3000

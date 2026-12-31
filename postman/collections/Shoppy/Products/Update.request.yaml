@@ -1,0 +1,40 @@
+$kind: http-request
+description: |-
+  Generated from cURL: curl --location --request PUT "http://localhost:5000/api/products/PRODUCT_ID" \
+  --header "Authorization: Bearer YOUR_ADMIN_TOKEN" \
+  --form "name=iPhone 15 Pro" \
+  --form "description=Updated description" \
+  --form "price=89999" \
+  --form "category=Mobiles" \
+  --form "stock=15" \
+  --form "image=@C:/path/to/iphone.jpg"
+url: http://localhost:5000/api/products/6b3262d7d5b610a6d28334dc
+method: PUT
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: iPhone 15 Pro
+    - type: text
+      key: description
+      value: Updated description
+    - type: text
+      key: price
+      value: "89999"
+    - type: text
+      key: category
+      value: Mobiles
+    - type: text
+      key: stock
+      value: "15"
+    - type: file
+      key: image
+      src:
+        - C:/path/to/iphone.jpg
+      disabled: true
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0v4b}}"
+order: 3000
