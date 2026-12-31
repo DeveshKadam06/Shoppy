@@ -6,8 +6,8 @@ A full-stack e-commerce application built using the MERN stack. Shoppy provides 
 
 | Service | Link |
 |---|---|
-| Live Website | [Add your Vercel URL] |
-| Backend API | [Add your Render URL] |
+| Live Website | shoppy-sooty.vercel.app |
+| Backend API | https://shoppy-62h4.onrender.com |
 | GitHub Repository | https://github.com/DeveshKadam06/Shoppy |
 | Postman Collection | [Add your public Postman collection link, if available] |
 
