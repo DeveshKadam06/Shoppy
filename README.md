@@ -6,10 +6,9 @@ A full-stack e-commerce application built using the MERN stack. Shoppy provides 
 
 | Service | Link |
 |---|---|
-| Live Website | shoppy-sooty.vercel.app |
+| Live Website | https://shoppy-sooty.vercel.app/shop |
 | Backend API | https://shoppy-62h4.onrender.com |
 | GitHub Repository | https://github.com/DeveshKadam06/Shoppy |
-| Postman Collection | [Add your public Postman collection link, if available] |
 
 > **Payment note:** Razorpay is configured for test-mode integration. Do not use this project to accept real payments until the payment workflow has been fully tested and reviewed.
 
@@ -21,29 +20,36 @@ A full-stack e-commerce application built using the MERN stack. Shoppy provides 
 ### Shop Page
 ![Shop Page](screenshots/02-shop-page.png)
 
-### Product Details
+### Footer
 ![Product Details](screenshots/03-product-details.png)
 
-### Shopping Cart
+### My Orders
 ![Shopping Cart](screenshots/04-shopping-cart.png)
 
-### Checkout
+### Shopping Cart
 ![Checkout](screenshots/05-checkout.png)
 
-### Admin Dashboard
+### Delivery & Payment
 ![Admin Dashboard](screenshots/06-admin-dashboard.png)
 
-### Product Management
+### Payment
 ![Product Management](screenshots/07-product-management.png)
 
-### Order Management
+### Admin Dashboard
 ![Order Management](screenshots/08-order-management.png)
 
-### My Orders
+### Product Management
 ![My Orders](screenshots/09-my-orders.png)
 
-### Authentication
+### Order Management
 ![Authentication](screenshots/10-authentication.png)
+
+### User_Customer Management
+screenshots\11-user_customerManagement.png
+
+### Register Page
+screenshots\12-registerPage.png
+
 
 ## Features
 
