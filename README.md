@@ -14,42 +14,41 @@ A full-stack e-commerce application built using the MERN stack. Shoppy provides 
 
 ## Screenshots
 
-### Homepage
-![Shoppy Homepage](screenshots/01-homepage.png)
+### 1. Homepage
+![Homepage](./screenshots/01-homepage.png)
 
-### Shop Page
-![Shop Page](screenshots/02-shop-page.png)
+### 2. Shop Page
+![Shop Page](./screenshots/02-shop-page.png)
 
-### Footer
-![Product Details](screenshots/03-product-details.png)
+### 3. Footer
+![Footer](./screenshots/03-footer.png)
 
-### My Orders
-![Shopping Cart](screenshots/04-shopping-cart.png)
+### 4. My Orders
+![My Orders](./screenshots/04-myorders.png)
 
-### Shopping Cart
-![Checkout](screenshots/05-checkout.png)
+### 5. Shopping Cart
+![Shopping Cart](./screenshots/05-shoppingCart.png)
 
-### Delivery & Payment
-![Admin Dashboard](screenshots/06-admin-dashboard.png)
+### 6. Delivery and Payment
+![Delivery and Payment](./screenshots/06-deilvery&payment.png)
 
-### Payment
-![Product Management](screenshots/07-product-management.png)
+### 7. Payment Page
+![Payment Page](./screenshots/07-paymentPage.png)
 
-### Admin Dashboard
-![Order Management](screenshots/08-order-management.png)
+### 8. Admin Dashboard
+![Admin Dashboard](./screenshots/08-adminDashboard.png)
 
-### Product Management
-![My Orders](screenshots/09-my-orders.png)
+### 9. Product Management
+![Product Management](./screenshots/09-productManagement.png)
 
-### Order Management
-![Authentication](screenshots/10-authentication.png)
+### 10. Order Management
+![Order Management](./screenshots/10-orderManagement.png)
 
-### User_Customer Management
-screenshots\11-user_customerManagement.png
+### 11. User and Customer Management
+![User and Customer Management](./screenshots/11-user_customerManagement.png)
 
-### Register Page
-screenshots\12-registerPage.png
-
+### 12. Registration Page
+![Registration Page](./screenshots/12-registerPage.png)
 
 ## Features
 
