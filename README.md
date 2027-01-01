@@ -27,7 +27,7 @@ A full-stack e-commerce application built using the MERN stack. Shoppy provides 
 ![My Orders](./screenshots/04-myorders.png)
 
 ### 5. Shopping Cart
-![Shopping Cart](./screenshots/05-shoppingCart.png)
+![Shoppy Shopping Cart](./screenshots/05-shoppingCart.png)
 
 ### 6. Delivery and Payment
 ![Delivery and Payment](./screenshots/06-deilvery&payment.png)
