@@ -15,40 +15,40 @@ A full-stack e-commerce application built using the MERN stack. Shoppy provides 
 ## Screenshots
 
 ### 1. Homepage
-![Homepage](./screenshots/01-homepage.png)
+![Shoppy Homepage](./screenshots/01-homepage.png)
 
 ### 2. Shop Page
-![Shop Page](./screenshots/02-shop-page.png)
+![Shoppy Shop Page](./screenshots/02-shop-page.png)
 
 ### 3. Footer
-![Footer](./screenshots/03-footer.png)
+![Shoppy Footer](./screenshots/03-footer.png)
 
 ### 4. My Orders
-![My Orders](./screenshots/04-myorders.png)
+![Shoppy My Orders](./screenshots/04-myorders.png)
 
 ### 5. Shopping Cart
 ![Shoppy Shopping Cart](./screenshots/05-shoppingCart.png)
 
 ### 6. Delivery and Payment
-![Delivery and Payment](./screenshots/06-deilvery&payment.png)
+![Shoppy Delivery and Payment](./screenshots/06-deilvery%26payment.png)
 
 ### 7. Payment Page
-![Payment Page](./screenshots/07-paymentPage.png)
+![Shoppy Payment Page](./screenshots/07-paymentPage.png)
 
 ### 8. Admin Dashboard
-![Admin Dashboard](./screenshots/08-adminDashboard.png)
+![Shoppy Admin Dashboard](./screenshots/08-adminDashboard.png)
 
 ### 9. Product Management
-![Product Management](./screenshots/09-productManagement.png)
+![Shoppy Product Management](./screenshots/09-productManagement.png)
 
 ### 10. Order Management
-![Order Management](./screenshots/10-orderManagement.png)
+![Shoppy Order Management](./screenshots/10-orderManagement.png)
 
 ### 11. User and Customer Management
-![User and Customer Management](./screenshots/11-user_customerManagement.png)
+![Shoppy User and Customer Management](./screenshots/11-user_customerManagement.png)
 
 ### 12. Registration Page
-![Registration Page](./screenshots/12-registerPage.png)
+![Shoppy Registration Page](./screenshots/12-registerPage.png)
 
 ## Features
 
