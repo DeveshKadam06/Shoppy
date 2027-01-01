@@ -11,7 +11,6 @@ A full-stack e-commerce application built using the MERN stack. Shoppy provides 
 | GitHub Repository | https://github.com/DeveshKadam06/Shoppy |
 
 > **Payment note:** Razorpay is configured for test-mode integration. Do not use this project to accept real payments until the payment workflow has been fully tested and reviewed.
-
 ## Screenshots
 
 ### 1. Homepage
@@ -49,6 +48,7 @@ A full-stack e-commerce application built using the MERN stack. Shoppy provides 
 
 ### 12. Registration Page
 ![Shoppy Registration Page](./screenshots/12-registerPage.png)
+
 
 ## Features
 
